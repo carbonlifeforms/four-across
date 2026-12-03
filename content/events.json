@@ -1,0 +1,28 @@
+{
+  "collections": {
+    "events": [
+      {
+        "id": "room",
+        "values": {
+          "title": "The back room",
+          "slug": "the-back-room",
+          "starts": "2026-12-18T20:00:00Z",
+          "place": "Harbour Street",
+          "summary": "We play for an hour. The door is the side door.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "hall",
+        "values": {
+          "title": "The parish hall",
+          "slug": "the-parish-hall",
+          "starts": "2027-01-16T19:30:00Z",
+          "place": "Up the hill",
+          "summary": "A longer set. There is a piano we will not use.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

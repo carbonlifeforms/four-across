@@ -1,0 +1,33 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+{{ $events := .Site.Plugins.events.events }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="poster">
+  <p class="kicker">{{ $home.line }}</p>
+  <h1>{{ $home.name }}</h1>
+  <ol class="sleeves">
+    {{ range $works }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span>{{ .title }}</span>
+        <em>{{ .year }}</em>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+  <div class="next">
+    <div>
+      <h2>Next</h2>
+      {{ range $events }}
+      <p><a href="{{ .url }}">{{ .title }}</a> <span>{{ .starts | date "2 January" }} · {{ .place }}</span></p>
+      {{ end }}
+    </div>
+    <div>
+      {{ range $posts }}
+      <h2>{{ .title }}</h2>
+      <p>{{ .summary }}</p>
+      {{ end }}
+    </div>
+  </div>
+</section>
