@@ -1,8 +1,8 @@
 # Four Across
 
-A four-piece. The records, the next rooms they play, and a note that is not a biography.
+A four-piece. The records, and where they play next.
 
-This repository is the Four Across template for SiteMill. The folder name `four-across` is the template id. The release tag `v1.0.1` is the template version. It is not the SiteMill app version.
+This repository is the Four Across template for SiteMill. The folder name `four-across` is the template id. The release tag `v1.1.0` is the template version. It is not the SiteMill app version.
 
 It is a free template. The files are public so SiteMill can download a tag. They are not offered under an open-source licence.
 

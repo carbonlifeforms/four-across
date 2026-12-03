@@ -9,12 +9,12 @@
           "year": "2024",
           "band": "Record",
           "position": "01",
-          "summary": "The first one. Recorded in a room that was too cold.",
+          "summary": "The first record. The room was cold.",
           "image": {
             "path": "media/ad/adde096a88e73f91884f176774d50c5d9a0c436a124d51226528bc1d11f548d6.svg",
             "alt": "The sleeve for Low Weather."
           },
-          "body": "The first one. Recorded in a room that was too cold.\n\nThe songs are under the name Four Across.",
+          "body": "The first record. The room was cold.\n\nThe songs are under the name Four Across.",
           "status": "published"
         }
       },
@@ -26,12 +26,12 @@
           "year": "2025",
           "band": "Record",
           "position": "02",
-          "summary": "Six songs, and a long pause in the middle of the fourth.",
+          "summary": "Six songs.",
           "image": {
             "path": "media/84/84efd02af3392a00c56ab200cc35d03404a80449d3bc1ea49d2e088878cfa94f.svg",
             "alt": "The sleeve for Second House."
           },
-          "body": "Six songs, and a long pause in the middle of the fourth.\n\nThe songs are under the name Four Across.",
+          "body": "Six songs.\n\nThe songs are under the name Four Across.",
           "status": "published"
         }
       },
@@ -60,12 +60,12 @@
           "year": "2026",
           "band": "Record",
           "position": "04",
-          "summary": "The one we are playing now.",
+          "summary": "What we are playing now.",
           "image": {
             "path": "media/81/81846e8257dfed2148158b7554c35b2460b2dd25e2c20815bf93000c24909522.svg",
             "alt": "The sleeve for Friday."
           },
-          "body": "The one we are playing now.\n\nThe songs are under the name Four Across.",
+          "body": "What we are playing now.\n\nThe songs are under the name Four Across.",
           "status": "published"
         }
       }
